@@ -1,0 +1,12 @@
+name: attendance_server
+description: REST API server for Student Attendance Manager using MongoDB.
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  mongo_dart: ^0.10.3
+  dart_frog: any
